@@ -1,0 +1,141 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+video{
+    object-fit: cover;
+    height: 100vh;
+    width: 100%;
+}
+.box{
+    position: relative;
+}
+.headermenu{
+    max-width: 1000px;
+    width: 100%;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 100px;
+    border: 2px solid red;
+}
+.box video{
+    position: absolute;
+}
+.headermenu img{
+position: absolute;
+
+}
+.box .menu{
+    position: absolute;
+    left: 500px;
+}
+header{
+    background-color: black;
+    color: white;
+    padding-top: 50px;
+}
+.menu{
+    display: flex;
+    gap: 30px;
+}
+.menu li{
+    list-style: none;
+}
+.menu a{
+    text-decoration: none;
+    color: white;
+}
+.box .div{
+    position: absolute;
+}
+.box1 .div{
+    position: absolute;
+}
+.box2 .div{
+    position: absolute;
+}
+.box3 .div{
+    position: absolute;
+}
+.box4 .div{
+    position: absolute;
+}
+.box5 .div{
+    position: absolute;
+}
+.box6 .div{
+    position: absolute;
+}
+.div{
+    width: 520px;
+    height: 185px;
+    top: 500px;
+    left: 50px;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    
+}
+.div p{
+    font-family: Arial;
+font-weight: 400;
+font-style: 'Regular';
+font-size: 17.19px;
+line-height: 38px;
+letter-spacing: 0%;
+vertical-align: middle;
+text-transform: uppercase;
+color: white;
+
+}
+.div h1{
+    font-family: Arial;
+font-weight: 400;
+font-style: 'Regular';
+font-size: 41px;
+line-height: 48px;
+letter-spacing: 0%;
+vertical-align: middle;
+text-transform: uppercase;
+
+}
+.div{
+    margin-left: 100px;
+}
+.div button{
+    width: 130px;
+height: 50px;
+border-width: 2px;
+border: 2px solid white;
+background-color: #ffffff0f;
+color: white;
+
+}
+.box1{
+    position: absolute;
+    top: 738px;
+}
+.box2{
+    position: absolute;
+    top: 1470px;
+}
+.box3{
+    position: absolute;
+    top: 2200px;
+}
+.box4{
+    position: absolute;
+    top: 2937px;
+}
+.box5{
+    position: absolute;
+    top: 3637px;
+}
+.rasm2{
+    width: 1515px;
+}
